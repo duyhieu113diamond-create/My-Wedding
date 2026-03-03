@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lời Mời Thành Hôn</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        .font-wedding { font-family: 'Dancing Script', cursive; }
+        body { font-family: 'Quicksand', sans-serif; scroll-behavior: smooth; }
+        .bg-gold { background-color: #d4af37; }
+        .text-gold { color: #d4af37; }
+        .bg-main { background: #fffcf5; }
+    </style>
+</head>
+<body class="bg-main text-gray-800">
+
+    <section class="h-screen flex flex-col items-center justify-center text-center p-4 bg-cover bg-center" style="background-image: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=2070');">
+        <div data-aos="fade-up">
+            <h2 class="text-xl uppercase tracking-widest mb-4">Save the Date</h2>
+            <h1 class="text-6xl md:text-8xl font-wedding text-gold mb-6" id="couple-names">Duy Hiếu & Thu Thủy</h1>
+            <p class="text-lg italic mb-8" id="guest-greeting">Thân mời bạn và người thương</p>
+            <div class="animate-bounce mt-10">
+                <svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 max-w-4xl mx-auto text-center">
+        <div class="grid md:grid-cols-2 gap-12" data-aos="fade-right">
+            <div id="side-info" class="p-8 border-2 border-gold rounded-tl-full rounded-br-full shadow-lg">
+                <h3 class="text-3xl font-wedding text-gold mb-4" id="side-title">Lễ Vu Quy</h3>
+                <p class="mb-2 font-bold" id="parent-names">Ông: Nguyễn Văn A & Bà: Trần Thị B</p>
+                <p class="mb-6">Trân trọng kính mời quý khách đến dự buổi tiệc chung vui cùng gia đình chúng tôi tại:</p>
+                <p class="text-xl font-medium mb-4" id="address">Địa chỉ: 123 Đường ABC, Quận XYZ, TP. Hồ Chí Minh</p>
+                <a id="map-link" href="#" target="_blank" class="inline-block bg-gold text-white px-6 py-2 rounded-full hover:bg-yellow-600 transition">Xem Bản Đồ</a>
+            </div>
+
+            <div class="flex flex-col justify-center" data-aos="fade-left">
+                <h3 class="text-4xl font-wedding text-gold mb-4">Thời Gian</h3>
+                <div class="text-5xl font-light mb-2">20 . 10</div>
+                <div class="text-xl tracking-widest uppercase">Năm 2026</div>
+                <div class="mt-6 p-4 border-t border-b border-gray-200">
+                    <p class="text-lg italic text-gray-600">"Sự hiện diện của bạn là niềm vinh hạnh lớn nhất của chúng tôi"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 bg-white shadow-inner">
+        <div class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-2">
+            <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=500" class="h-64 w-full object-cover rounded shadow" data-aos="zoom-in">
+            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=500" class="h-64 w-full object-cover rounded shadow" data-aos="zoom-in" data-aos-delay="100">
+            <img src="https://images.unsplash.com/photo-1460364154753-c00609353982?q=80&w=500" class="h-64 w-full object-cover rounded shadow" data-aos="zoom-in" data-aos-delay="200">
+            <img src="https://images.unsplash.com/photo-1519225495810-751783d9cf07?q=80&w=500" class="h-64 w-full object-cover rounded shadow" data-aos="zoom-in" data-aos-delay="300">
+        </div>
+    </section>
+
+    <section class="py-20 text-center bg-gray-50">
+        <h3 class="text-4xl font-wedding text-gold mb-8">Xác Nhận Tham Dự</h3>
+        <p class="mb-6 px-4">Để chúng tôi có thể đón tiếp chu đáo nhất, vui lòng phản hồi trước ngày 10.10.2026</p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+            <a href="https://zalo.me/sdt-cua-ban" target="_blank" class="bg-blue-500 text-white px-8 py-3 rounded shadow-md hover:opacity-90 transition">Phản hồi qua Zalo</a>
+            <a href="#" class="bg-gray-800 text-white px-8 py-3 rounded shadow-md hover:bg-black transition">Gửi lời chúc</a>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-400 text-sm italic">
+        Made with ❤️ for Duy Hiếu & Thu Thủy
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // LOGIC TÙY CHỈNH DỰA TRÊN URL
+        const urlParams = new URLSearchParams(window.location.search);
+        
+        // 1. Tùy chỉnh tên khách mời (?to=Anh+Nam)
+        const guestName = urlParams.get('to');
+        if (guestName) {
+            document.getElementById('guest-greeting').innerText = `Thân mời ${guestName.replace(/\+/g, ' ')}`;
+        }
+
+        // 2. Tùy chỉnh Nhà trai / Nhà gái (?side=trai hoặc ?side=gai)
+        const side = urlParams.get('side');
+        if (side === 'trai') {
+            document.getElementById('side-title').innerText = "Lễ Thành Hôn";
+            document.getElementById('parent-names').innerText = "Ông: Nguyễn Văn Trai & Bà: Lê Thị Trai";
+            document.getElementById('address').innerText = "Địa chỉ: Nhà Trai - 456 Đường DEF, Hà Nội";
+            document.getElementById('map-link').href = "https://maps.google.com/?q=Hanoi";
+        } else if (side === 'gai') {
+            document.getElementById('side-title').innerText = "Lễ Vu Quy";
+            document.getElementById('parent-names').innerText = "Ông: Trần Văn Gái & Bà: Phạm Thị Gái";
+            document.getElementById('address').innerText = "Địa chỉ: Nhà Gái - 789 Đường GHI, Đà Nẵng";
+            document.getElementById('map-link').href = "https://maps.google.com/?q=Danang";
+        }
+    </script>
+</body>
+</html>
